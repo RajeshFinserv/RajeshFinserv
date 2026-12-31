@@ -6,7 +6,7 @@ $phone=$_POST['phone'];
 $investment=$_POST['investment'];
 $message=$_POST['message'];
 
-$to = "contact@rajeshfinserv.com";
+$to = "rajesh26k@gmail.com";
 $subject = 'New Request For Contact';
 $from = "$email";
 
